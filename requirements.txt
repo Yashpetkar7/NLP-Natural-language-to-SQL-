@@ -1,0 +1,20 @@
+# Core app
+streamlit>=1.32
+pandas>=2.0
+
+# Phase B (option 1): Hugging Face Router API -- hosted chat models via an
+# OpenAI-compatible client. Used when HF_TOKEN is set. High quality, no GPU.
+openai>=1.40
+
+# Phase B (option 2): local Hugging Face transformer (CPU is fine for
+# flan-t5-small). torch can be slow to install; the app falls back to the
+# local model, then to demo SQL, if the API is unavailable.
+transformers>=4.38
+torch>=2.0
+sentencepiece>=0.1.99
+
+# Tests
+pytest>=8.0
+
+# Optional: load .env files automatically
+python-dotenv>=1.0
